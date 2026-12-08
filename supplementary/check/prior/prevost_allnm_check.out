@@ -1,0 +1,9 @@
+ranges: T1,T2 1<=k<=8, 0<=m<=6; T3,T4 0<=k<=8, 0<=m<=6; T5 0<=n<=6, 0<=m<=6; T6 same with m<=n; exact
+T3 h_k(m)=D_k(m)                   True
+T1 F(t)-F(t-1)                     True
+T2 F'(0)=1/k                       True
+T4 D recursion                     True
+T5 Z = sum a_k(n) h_k(m)           True
+T5 Z = P_n(m)phi(m) - Q_n(m)       True
+T6 vdP array (m<=n)                True
+ALL PASS

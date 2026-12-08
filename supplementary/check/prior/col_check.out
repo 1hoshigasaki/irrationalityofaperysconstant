@@ -1,0 +1,7 @@
+range 0 <= n, l <= 6; exact
+identity                       True
+G'(0)=0 (n,l not both 0)       True
+U column                       True
+V column                       True
+Cohen r                        True
+ALL PASS

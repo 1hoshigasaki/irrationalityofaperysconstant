@@ -1,0 +1,53 @@
+block 1: F_1 = 10 zeta(3) - 12 = 0.0205690315959, direct sum = 0.0205690315959
+blocks 2-3: n = 1..40
+block 4: b = 0..40
+block 5: n = 1..40, 176 pairs (n, p) with p prime, sqrt(2n) < p <= n
+block 6: n = 1..40; E_n <= n^sqrt(2n) and D_n < 3^n also for n <= 1000
+block 7: n = 7, p = 5 and n = 5, p = 5; residue row 2431 0000 3124 0000 0000 3421 0000 2134
+block 8: 27 rho = 0.7948057911; Ball's bound checked for n = 1..40; F_40 = 3.52447e-64 < 3.22148e-54
+block 9: psi(1)-psi(2/3)-1/2 = 0.241019; prime sum (N = 10^5) = 0.2409; needed 4+4log(sqrt2-1) = 0.474506; e^4 rho = 1.6072; e^(4-0.241) rho = 1.263; e^3 rho = 0.59126
+information (not claimed, not used): U_n in Z for all n <= 40: True; D_n^3 V_n in Z: True
+
+ok   1 NUMERICAL F_1 = 10 zeta(3) - 12 = direct sum (30 digits): 1/1
+ok   1 T_1(t) = (2t+1)(t-1)(t+2)/(t^4(t+1)^4) at t = 3, 7/2: 1/1
+ok   1 U_1 = 10, V_1 = 12: 1/1
+ok   1 n=1 table A_{s,0} = (0,-5,5,-2), A_{s,1} = (0,5,5,2): 1/1
+ok   2 (crude) D_n^(4-s) A_{s,j} in Z: 3440/3440
+ok   2 (initial) D_n U_n, D_n^4 V_n in Z: 40/40
+ok   2 (pf) holds at t = 15/2 (n <= 12): 12/12
+ok   2 (sym) A_{s,n-j} = (-1)^(s+1) A_{s,j}: 3440/3440
+ok   2 A_{4,n/2} = 0 for n even: 20/20
+ok   2 sum_j A_{s,j} = 0 for s = 1, 2, 4: 120/120
+ok   3 cross-check (not used in the proof): U_n = 2u_n, V_n = 2v_n: 40/40
+ok   4 (C) = (Cfact) = (constant) middle expression: 861/861
+ok   4 C_d = coefficient of (t+d)^-4 in T_b (b >= 1): 860/860
+ok   4 C_{b-d} = -C_d: 861/861
+ok   4 sum_d C_d = 0: 41/41
+ok   5 (coeff) p^(4-s) A_{s,cp+d} = C_d B_{s,c} (d <= b), 0 (d > b) mod p: 19440/19440
+ok   5 (harmonic) p^s H_j^(s) = H_c^(s) mod p: 19440/19440
+ok   5 (saving) v_p(U_n) >= 0: 176/176
+ok   5 (saving) v_p(V_n) >= -3: 176/176
+ok   5 p^(4-s) A_{s,j} in A (p-integral): 19440/19440
+ok   6 (E) E_n <= n^sqrt(2n): 40/40
+ok   6 (E) E_n <= n^sqrt(2n) for n <= 1000: 1/1
+ok   6 (finalarith) E_n U_n in Z, E_n D_n^3 V_n in Z: 40/40
+ok   6 D_n < 3^n for n <= 1000 (Hanson's bound, numerically): 1/1
+ok   6 E_1, E_2, E_8, E_12 = 1, 2, 24, 72: 1/1
+ok   6 lcm(1..n) for n = 1, 4, 6, 10 = 1, 12, 60, 2520: 1/1
+ok   7 (p^3 A_{1,0}, p^2 A_{2,0}, p A_{3,0}, A_{4,0}) = (137423622623/144, -2816395048/63, 4331479/3, -24024): 1/1
+ok   7 B_{.,0} = (46,-23,9,-2), B_{.,1} = (-46,-23,-9,-2): 1/1
+ok   7 C_0 B_{.,0} = (552,-276,108,-24) = (2,4,3,1) mod 5: 1/1
+ok   7 U_7 = 1168614730, V_7 = 963652602684713/686000, 686000 = 2^4 5^3 7^3: 1/1
+ok   7 n=5, p=5: all p^(4-s) A_{s,j} = 0 mod 5: 1/1
+ok   7 n=7, p=5: C = (12, 0, -12): 1/1
+ok   7 residue row 2431 0000 3124 0000 0000 3421 0000 2134: 1/1
+ok   8 27 rho < 1 exactly: 27 rho = 459 - 324 sqrt2 < 1 <=> 2*162^2 = 52488 > 52441 = 229^2: 1/1
+ok   8 NUMERICAL 0 < F_n < 20 (n+1)^4 rho^n: 40/40
+ok   8 NUMERICAL rho = 17 - 12 sqrt2: 1/1
+ok   9 NUMERICAL e^(4 - 0.241) rho > 1 (termwise large-prime gain insufficient): 1/1
+ok   9 NUMERICAL e^3 rho < 1 (saving at every large prime suffices): 1/1
+ok   9 NUMERICAL e^4 rho > 1 (coefficientwise bounds D_n^4 insufficient): 1/1
+ok   9 NUMERICAL needed gain 4 + 4 log(sqrt2 - 1) = 0.4745: 1/1
+ok   9 NUMERICAL prime sum (1/N) sum_{sqrt N < p <= N, {N/p} >= 2/3} log p near 0.241 (N = 10^5): 1/1
+ok   9 NUMERICAL psi(1) - psi(2/3) - 1/2 = 0.241 (to 3 digits): 1/1
+ALL CHECKS PASSED

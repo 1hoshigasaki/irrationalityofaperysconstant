@@ -1,0 +1,42 @@
+ranges: convergents of (4) n = 0..40; recurrences (13) n <= 40; Apery and p.877 formulas k <= 10;
+        staircase indices 0..9 (rho_0^2 .. rho_9^2) vs g_(2n), h_(2n), n <= 17; contraction n <= 18
+(4) as printed: 2+1/|2+2/|4+1/|3+4/|2+2/|4+6/|6+4/|5+9/|4+6/|6+12/|8+9/|7+16/|6              True
+P_N/Q_N -> 2 zeta(3) (N = 40, error < 1e-25)                                                 True
+h_0 = 1 (as printed): h_n/g_n = P_n/Q_n for all n <= N                                       False
+h_0 = 2: h_n/g_n = P_n/Q_n for all n <= N                                                    True
+g_n integers (n <= N)                                                                        True
+g_{4k-2} = u_k, h_{4k-2} = 2 v_k (Apery)                                                     True
+p.877: g_{4k} formula                                                                        True
+p.877: g_{4k-1} formula                                                                      True
+p.877: g_{4k-2} formula                                                                      True
+p.877: g_{4k-3} formula                                                                      True
+staircase u = 1,1,5,13,73,253,1445,5741,33001 (text, Sec. 11.2)                              True
+g_{2n} = u at staircase index (n+1)/2                                                        True
+h_{2n} = 2 v at staircase index (n+1)/2                                                      True
+index 0 of the staircase (rho_0^2: u=1, v=0) = (g_{-2}, h_{-2}) not in (4): (4) starts at rho_1 rho_0 True
+even part of (13) = p.879 recurrence                                                         True
+even part of (13), at whole steps = (SQ)                                                     True
+even part of (13), at half steps = (MIX)                                                     True
+(SQ) on staircase u, v                                                                       True
+(MIX) on staircase u, v                                                                      True
+ALL PASS (the line 'h_0 = 1 (as printed)' is expected False: printed r_0 = 2zeta(3)-1, h_0 = 1 is a misprint for 2zeta(3)-2, 2)
+
+n   b_n a_n   P_n/Q_n (convergent)        g_n        h_n      staircase?
+-1                                               0          1   
+0             2/1                                1          2   staircase 0 1/2 (rho_1 rho_0): u=1, 2v=2
+1     2   1   5/2                                1        5/2   (odd: not a staircase number)
+2     4   2   24/10                              5         12   staircase 1 (rho_1 rho_1): u=5, 2v=12
+3     3   1   77/32                              8       77/4   (odd: not a staircase number)
+4     2   4   250/104                           13      125/4   staircase 1 1/2 (rho_2 rho_1): u=13, 2v=125/4
+5     4   2   1154/480                          20     577/12   (odd: not a staircase number)
+6     6   6   8424/3504                         73      351/2   staircase 2 (rho_2 rho_2): u=73, 2v=351/2
+7     5   4   46736/19440                      135     2921/9   (odd: not a staircase number)
+8     4   9   262760/109296                    253   32845/54   staircase 2 1/2 (rho_3 rho_2): u=253, 2v=32845/54
+9     6   6   1856976/772416                   447   38687/36   (odd: not a staircase number)
+10    8  12   18008928/7490880                1445   62531/18   staircase 3 (rho_3 rho_3): u=1445, 2v=62531/18
+11    7   9   142775280/59387904              2864 991495/144   (odd: not a staircase number)
+12    6  16   1144794528/476181504            5741 3974981/288   staircase 3 1/2 (rho_4 rho_3): u=5741, 2v=3974981/288
+13    8  12   10871659584/4522106880         10904 18874409/720   (odd: not a staircase number)
+14   10  20   131612486400/54744698880       33001 11424695/144   staircase 4 (rho_4 rho_4): u=33001, 2v=11424695/144
+15    9  16   1358458930944/565056000000     68125 589608911/3600   (odd: not a staircase number)
+16    8  25   14157983607552/5889065472000    142001 6144958163/18000   staircase 4 1/2 (rho_5 rho_4): u=142001, 2v=6144958163/18000

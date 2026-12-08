@@ -1,0 +1,21 @@
+[def] u_n, v_n: recurrence = Lemma 2 = alpha/beta form, n <= 30: 31 values; v1,v2,v3 = 6 351/4 62531/36
+[fact] factorisation lemma, p in 2,3,5,7,11, n < min(p^3,160): 34049 pairs (n,j)
+[thm] digit congruence, all primes p <= 600, p <= n <= 600: 36213 pairs (n,p), of which 32360 with one step (n < p^2); [gess] same range
+[cons a] valuation criterion vs true denominators: 36213 pairs (n,p), p <= n <= 600
+[cons b] v_p(v_(p^k)) = -3k, p >= 5, p^k <= 600: 116 cases
+[cons c] d_n^3 v_n even for 2 <= n <= 600, divisible by 3 for 3 <= n <= 600; den(v_n) = d_n^3 exactly for n in [1]; d_2^3 v_2 = 702, d_3^3 v_3 = 375186
+[cons d] p^3 v_n/u_n = v_a/u_a when p does not divide u_a u_b: 31687 pairs, n < p^2, n <= 600
+[cons d] digit form p^(3k) v_n/u_n = v_(n_k)/u_(n_k) when p divides no u_(n_i): 34817 pairs, p <= n <= 600
+[short] primes < 100 dividing no u_b (b < p): [2, 3, 7, 13, 23, 29, 43, 47, 53, 67, 71, 79, 83, 89]
+[short] the other primes < 100: [5, 11, 17, 19, 31, 37, 41, 59, 61, 73, 97]
+[short] v_n = 6 u_n sum 1/(k^3 u_k u_(k-1)) and p does not divide u_k (k <= n) on 410 pairs
+[short] p = 5, 5 <= n < 25: summands 125*6u_n/(k^3 u_k u_(k-1)) not 5-integral: 28
+[table] V(n,m) = rational part of Val[rho_n rho_m] off the diagonal, 5 pairs, numerically: max error 1.2e-07
+[table] p^3 V(n,m) = U(b,b') V(a,a') mod p, p in 2,3,5,7, m <= n < p^2: 1605 cases (V(n,n) = v_n checked n < 12)
+[zeta2] p^2 r_n = u*_b r_a mod p, primes p < 40, p <= n <= min(p^2-1, 60): 378 cases; r_1, r_2 = 5, 125/4
+[super] p^3 v_(pm) = v_m mod p^3, 1 <= m < p, p <= 23: 91 cases (80 with valuation exactly 3)
+[ex] p=5, n=7: 125 v_7 = 963652602684713/10976 residue 3 ; u_2 v_1 = 438 residue 3
+[ex] p=2, n=6 (a=3 >= p): 8 v_6 = 20637706271/100  2-adic valuation -2 ; 2^6 v_6 residue 0 = u_0 u_1 v_1 mod 2 = 0
+[ex] p=5: u_1 = 5 ; n=6=1*5+1: v_5(v_6) = -2  (criterion: 5 | u_1)
+[ex] p=13: num v_2 = 351 = 27*13; v_13(v_26) = -2
+FAILURES: 0

@@ -1,0 +1,76 @@
+=== (a) partial fractions and denominators ===
+partial fractions of rho_n sigma_n = sum A_k/(t+k)^2 + B_k/(t+k), and sum B_k = 0, n=0..8: True
+d_n * B_k integer, n=0..12: True
+u_0..u_6 = [1, 3, 19, 147, 1251, 11253, 104959]
+r_0..r_4 = [Fraction(0, 1), Fraction(5, 1), Fraction(125, 4), Fraction(8705, 36), Fraction(32925, 16)]
+r_1 == 5: True   r_2 == 125/4: True
+d_n^2 r_n integer, n=0..12: True
+d_n r_n integer? (is one factor enough) n=0..12: [True, True, False, False, False, False, False, False, False, False, False, False, False]
+d_n^2 r_n for n=0..6: [Fraction(0, 1), Fraction(5, 1), Fraction(125, 1), Fraction(8705, 1), Fraction(296325, 1), Fraction(66637595, 1), Fraction(621542285, 1)]
+Z_2(n,n) = u_n zeta(2) - r_n, compared with direct sum over t > n, n=0..8:
+  n=0: direct=1.64493406684823  formula=1.64493406684823  diff=0.0
+  n=1: direct=-0.0651977994553207  formula=-0.0651977994553207  diff=4.26e-251
+  n=2: direct=0.00374727011630229  formula=0.00374727011630229  diff=-5.59e-251
+  n=3: direct=-0.000247728866269394  formula=-0.000247728866269394  diff=5.22e-250
+  n=4: direct=1.7627131272027e-5  formula=1.7627131272027e-5  diff=-6.38e-249
+  n=5: direct=-1.31246346593147e-6  formula=-1.31246346593147e-6  diff=-6.66e-248
+  n=6: direct=1.00776323486001e-7  formula=1.00776323486001e-7  diff=7.85e-247
+  n=7: direct=-7.91212964371946e-9  formula=-7.91212964371946e-9  diff=8.92e-246
+  n=8: direct=6.31743771120533e-10  formula=6.31743771120533e-10  diff=-3.19e-245
+=== recurrence (n+1)^2 y_{n+1} = (11n^2+11n+3) y_n + n^2 y_{n-1}, n=1..11 ===
+for u: True (n=1..39)
+for r: True (n=1..11)
+=== (b) crude bound and sign ===
+(-1)^n z_n > 0 and |z_n| < 1/n, n=1..30: True
+z_0..z_5: ['1.6449341', '-0.065197799', '0.0037472701', '-0.00024772887', '1.7627131e-5', '-1.3124635e-6']
+=== (c) Wronskian ===
+k^2 w_k = 5(-1)^(k-1) exactly, k=1..40: True
+w_1 = u_1 z_0 - u_0 z_1 = 5.0
+partial sums of 5 sum_{k<=n} (-1)^(k-1)/(k^2 u_k u_{k-1}) equal r_n/u_n exactly, n=1..40: True
+first partial sums: ['5/3', '125/76', '8705/5292', '10975/6672']
+  as decimals: ['1.66666666666667', '1.64473684210526', '1.64493575207861', '1.64493405275779', '1.64493406696486']  zeta(2) = 1.64493406684823
+|z_n| < 5/(n u_n), n=1..40: True
+ratio |z_n| n u_n / 5, n=1..8: ['0.03912', '0.02848', '0.02185', '0.01764', '0.01477', '0.01269', '0.01112', '0.0099']
+=== (d) growth ===
+u_n <= u_{n+1}, n=0..39: True
+ratios u_{n+1}/u_n, n=0..15: [3.0, 6.333, 7.737, 8.51, 8.995, 9.327, 9.569, 9.752, 9.896, 10.012, 10.107, 10.187, 10.255, 10.314, 10.364, 10.409]
+((1+sqrt5)/2)^5 = 11.09017 ; u_40/u_39 = 10.814832
+first n with u_{n+1} >= 10 u_n for all later n<=39: 9
+n^2 - 9n - 7 at n=9,10: -7 3 ; identity check: True
+u_10 = 970336269
+u_{n+1} < 12 u_n, n=0..39: True
+=== (e) conclusion: q_n zeta(2) - p_n = d_n^2 z_n ===
+  n=1: d_n=1, q_n=3, p_n=5, q_n zeta(2)-p_n = -0.0651978
+  n=2: d_n=2, q_n=76, p_n=125, q_n zeta(2)-p_n = 0.0149891
+  n=3: d_n=6, q_n=5292, p_n=8705, q_n zeta(2)-p_n = -0.00891824
+  n=4: d_n=12, q_n=180144, p_n=296325, q_n zeta(2)-p_n = 0.00253831
+  n=5: d_n=60, q_n=40510800, p_n=66637595, q_n zeta(2)-p_n = -0.00472487
+  n=6: d_n=60, q_n=377852400, p_n=621542285, q_n zeta(2)-p_n = 0.000362795
+  n=7: d_n=420, q_n=177159754800, p_n=291416115945, q_n zeta(2)-p_n = -0.0013957
+  n=8: d_n=840, q_n=6910569489600, p_n=11367431174765, q_n zeta(2)-p_n = 0.000445758
+  n=9: d_n=2520, q_n=615472849051200, p_n=1012412256624455, q_n zeta(2)-p_n = -0.000324576
+  n=10: d_n=2520, q_n=6162023442657600, p_n=10136122281544875, q_n zeta(2)-p_n = 2.65397e-5
+  n=11: d_n=27720, q_n=7536081720848788800, p_n=12396357553176378875, q_n zeta(2)-p_n = -0.000264879
+  n=12: d_n=27720, q_n=76772340896242622400, p_n=126285438931914790125, q_n zeta(2)-p_n = 2.20079e-5
+d_n < 3^n, n=1..40: True
+final bound 5*9^n/(n*10^(n-10)*u_10) at n=10,50,100,200: ['1.7967', '0.0053113', '1.3687e-5', '1.8177e-10']
+final bound < 1 first at n = 14
+crude bound 5*9^n*10^10/(n*10^n) (u_10>=1 replaced) < 1 first at n = 185
+true d_n^2 |z_n|, n=1..8: ['0.0652', '0.01499', '0.008918', '0.002538', '0.004725', '0.0003628', '0.001396', '0.0004458']
+=== (f) margin ===
+lower ratio bound (11n^2+11n+3)/(n+1)^2 at n=10,100: ['10.0248', '10.8914']
+upper ratio bound (12n^2+11n+3)/(n+1)^2 < 12:  True (n=0..999; holds for all n since 13n+9>0)
+|z_n| >= (40/9)/((n+1)^2 u_{n+1}), n=0..39: True
+u_{n+1} >= 3 u_n, n=0..39: True
+16^n |z_n| (grows), n=5,10,20,39: ['1.376', '4.595', '92.92', '5.129e+4']
+e^2 = 7.38906  sqrt(10) = 3.16228  sqrt(11) = 3.31662  sqrt(gold^5) = 3.33019
+=== extra: two-sided bound from the alternating series ===
+(8/9)*5/((n+1)^2 u_{n+1}) <= |z_n| <= 5/((n+1)^2 u_{n+1}), n=0..39: True
+ratio |z_n| (n+1)^2 u_{n+1}/5, n=0..8: ['0.98696', '0.991007', '0.991528', '0.991708', '0.991791', '0.991835', '0.991862', '0.991879', '0.991891']
+tau_{k+1}/tau_k <= 1/9, k=1..39: True
+|z_n| > (10/27)/((n+1)^2 12^n), n=0..39: True
+=== extra: by hand n=1 ===
+n=1: A = [1, 2]  B = ['-3', '3']  value of rho_1 sigma_1 at t=1: 0
+n=2: A = [1, 12, 6]  B = ['-9/2', '-10', '29/2']
+u_n zeta(2) - r_n for n=1,2: -0.0651977994553 0.0037472701163
+5/3 - 5/228 = 125/76 ; third term 5/(9*147*19) = 5/25137

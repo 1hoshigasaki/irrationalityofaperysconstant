@@ -1,0 +1,3 @@
+exp(1.03883) = 2.82590876615
+max over 1<=n<=20000 of psi(n)/n = log lcm(1..n)/n: 1.03882057761 at n = 113
+exp of that max: 2.82588213946

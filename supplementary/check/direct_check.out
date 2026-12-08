@@ -1,0 +1,114 @@
+1. the polynomial equation (D.1), symbolic in n and t
+ok   (n-t)(n+1+t) = N - t - t^2
+ok   right side of (D.1) has degree <= 4 in t (the terms t^6, t^5 cancel)
+ok   both sides of (D.1) have degree <= 4 in t
+ok   x + y = 2n+1
+ok   p(-n) = a (2n+1)^2
+ok   p(n+1) = c (2n+1)^2
+ok   p'(-n) = (2n+1)(b-2a)
+ok   p'(n+1) = (2n+1)(2c-b)
+ok   p(0) = a(n+1)^2 + bN + cn^2
+ok   x^2, xy, y^2 are a basis of the polynomials of degree <= 2 (determinant (2n+1)^3)
+2. the five conditions, symbolic in n
+ok   left side at t = n is C 4n^2(2n+1)^2
+ok   right side at t = n is c (2n+1)^2 n^4
+ok   left side at t = -n-1 is A 4(n+1)^2(2n+1)^2
+ok   right side at t = -n-1 is a (2n+1)^2 (n+1)^4
+ok   derivative of the left side at t = n is C 4n(2n+1)(4n+1)
+ok   derivative of the right side at t = n is n^4(2n+1)(2c-b) + 4n^3 c(2n+1)^2
+ok   with C = c n^2/4 the derivative condition at t = n is  n b = 3(2n+1) c
+ok   derivative of the left side at t = -n-1 is -A 4(n+1)(2n+1)(4n+3)
+ok   derivative of the right side at t = -n-1 is (n+1)^4(2n+1)(b-2a) - 4(n+1)^3 a(2n+1)^2
+ok   with A = a (n+1)^2/4 the derivative condition at t = -n-1 is  (n+1) b = 3(2n+1) a
+ok   log-derivative count at t = n: 1/n + 2/(2n+1) - 4/n = 2/(2n+1) - 3/n
+ok   left side at t = 0 is N^2 (A+B+C)
+ok   right side at t = 0 is -N^2 p(0)
+3. the solution, symbolic in n
+ok   a = 4(n+1), b = 12(2n+1), c = 4n satisfy both derivative conditions
+ok   A = a(n+1)^2/4 = (n+1)^3, C = c n^2/4 = n^3
+ok   p = 4(n+1)x^2 + 12(2n+1)xy + 4n y^2 = 4(2n+1)(-2t^2+t+(2n+1)^2) = s
+ok   s(0) = 4(2n+1)^3
+ok   4(n+1)^3 + 12(2n+1)N + 4n^3 = 4(2n+1)^3
+ok   (n+1)^3 + n^3 = (2n+1)(N+1)
+ok   4N+1 = (2n+1)^2
+ok   b_n = 4(2n+1)^3 + (n+1)^3 + n^3
+ok   b_n = (2n+1)(17N+5)
+ok   b_n = 6 c_n - n^3 - (n+1)^3
+ok   6 c_n = 4(2n+1)^3 + 2(n^3 + (n+1)^3)
+ok   s(-n) = 4(2n+1)^2 (n+1), s(n+1) = 4(2n+1)^2 n
+ok   (D.1) holds identically in n and t with these six values
+ok   (D.1) is five linear equations (coefficients of t^0..t^4) in A, B, C, a, b, c
+ok   the 5 x 6 system has rank 5 for symbolic n: its solutions form a line
+ok   the line is spanned by ((n+1)^3, -b_n, n^3; 4(n+1), 12(2n+1), 4n)
+ok   rank 5 at n = 1
+ok   rank 5 at n = 2
+ok   rank 5 at n = 3
+ok   rank 5 at n = 4
+ok   rank 5 at n = 5
+ok   rank 5 at n = 6
+4. the identity of the lemma
+ok   divided by rho_n(t)^2 (rules (a), (b)): identity holds, symbolic in n and t
+ok   n = 1: (n+1)^3 rho_(n+1)^2 - b_n rho_n^2 + n^3 rho_(n-1)^2 = H(t) - H(t-1), exact in t
+ok   n = 1: rules (a) and (b)
+ok   n = 1: poles of H at -1..-2, order <= 2
+ok   n = 1: H has the finite limit -8(2n+1) at infinity
+ok   n = 1: H(0) = 0 and H'(0) = 0
+ok   n = 2: (n+1)^3 rho_(n+1)^2 - b_n rho_n^2 + n^3 rho_(n-1)^2 = H(t) - H(t-1), exact in t
+ok   n = 2: rules (a) and (b)
+ok   n = 2: poles of H at -1..-3, order <= 2
+ok   n = 2: H has the finite limit -8(2n+1) at infinity
+ok   n = 2: H(0) = 0 and H'(0) = 0
+ok   n = 3: (n+1)^3 rho_(n+1)^2 - b_n rho_n^2 + n^3 rho_(n-1)^2 = H(t) - H(t-1), exact in t
+ok   n = 3: rules (a) and (b)
+ok   n = 3: poles of H at -1..-4, order <= 2
+ok   n = 3: H has the finite limit -8(2n+1) at infinity
+ok   n = 3: H(0) = 0 and H'(0) = 0
+ok   n = 4: (n+1)^3 rho_(n+1)^2 - b_n rho_n^2 + n^3 rho_(n-1)^2 = H(t) - H(t-1), exact in t
+ok   n = 4: rules (a) and (b)
+ok   n = 4: poles of H at -1..-5, order <= 2
+ok   n = 4: H has the finite limit -8(2n+1) at infinity
+ok   n = 4: H(0) = 0 and H'(0) = 0
+ok   n = 5: (n+1)^3 rho_(n+1)^2 - b_n rho_n^2 + n^3 rho_(n-1)^2 = H(t) - H(t-1), exact in t
+ok   n = 5: rules (a) and (b)
+ok   n = 5: poles of H at -1..-6, order <= 2
+ok   n = 5: H has the finite limit -8(2n+1) at infinity
+ok   n = 5: H(0) = 0 and H'(0) = 0
+ok   n = 6: (n+1)^3 rho_(n+1)^2 - b_n rho_n^2 + n^3 rho_(n-1)^2 = H(t) - H(t-1), exact in t
+ok   n = 6: rules (a) and (b)
+ok   n = 6: poles of H at -1..-7, order <= 2
+ok   n = 6: H has the finite limit -8(2n+1) at infinity
+ok   n = 6: H(0) = 0 and H'(0) = 0
+ok   u_0 = 1, u_1 = 5, v_0 = 0, v_1 = 6
+ok   n = 1: (A) for u_n and for v_n (hence for z_n = u_n zeta(3) - v_n)
+ok   n = 2: (A) for u_n and for v_n (hence for z_n = u_n zeta(3) - v_n)
+ok   n = 3: (A) for u_n and for v_n (hence for z_n = u_n zeta(3) - v_n)
+ok   n = 4: (A) for u_n and for v_n (hence for z_n = u_n zeta(3) - v_n)
+ok   n = 5: (A) for u_n and for v_n (hence for z_n = u_n zeta(3) - v_n)
+ok   n = 6: (A) for u_n and for v_n (hence for z_n = u_n zeta(3) - v_n)
+5. the comparison, symbolic in n and t (quotients by rho_n(t)^2)
+ok   Lemma 5 at n, p = x^2: H_p(t) - H_p(t-1) is the stated combination
+ok   Lemma 5 at n-1, p = y^2: H_p(t) - H_p(t-1) is the stated combination
+ok   Lemma 4, p = xy: H_p(t) - H_p(t-1) is the stated combination
+ok   (n+1)^3 [MIX-id at n] + n^3 [MIX-id at n-1] + 6 [SQ-id] = the direct identity (mixed products cancel)
+ok   s = 4(n+1)x^2 + 12(2n+1)xy + 4n y^2
+ok   both mixed coefficients vanish for a, b, c = 4(n+1), 12(2n+1), 4n
+ok   the two derivative conditions are, up to factors, the vanishing of the two mixed coefficients
+ok   half-steps: the polynomials compared in Sections 7.3, 7.4 are quadratic
+ok   direct: the polynomials compared are quartic
+ok   n = 1: 8*73 = 117*5 - 1, and b_1 = 117 = 4*27 + 8 + 1
+6. the zeta(2) analogue, exact for n = 1..6
+ok   divided by rho_n sigma_n: (n+1)^2 rho_(n+1)sigma_(n+1) - (11n^2+11n+3) rho_n sigma_n - n^2 rho_(n-1)sigma_(n-1) = H(t) - H(t-1), H(t-1) = (-t^2 + 3(2n+1)t + 11n^2+9n+2) rho_n sigma_n, symbolic in n and t
+ok   n = 1: the zeta(2) identity, exact in t
+ok   n = 1: its H satisfies the hypotheses of Lemma 3' and H(0) = 0
+ok   n = 2: the zeta(2) identity, exact in t
+ok   n = 2: its H satisfies the hypotheses of Lemma 3' and H(0) = 0
+ok   n = 3: the zeta(2) identity, exact in t
+ok   n = 3: its H satisfies the hypotheses of Lemma 3' and H(0) = 0
+ok   n = 4: the zeta(2) identity, exact in t
+ok   n = 4: its H satisfies the hypotheses of Lemma 3' and H(0) = 0
+ok   n = 5: the zeta(2) identity, exact in t
+ok   n = 5: its H satisfies the hypotheses of Lemma 3' and H(0) = 0
+ok   n = 6: the zeta(2) identity, exact in t
+ok   n = 6: its H satisfies the hypotheses of Lemma 3' and H(0) = 0
+
+ALL OK

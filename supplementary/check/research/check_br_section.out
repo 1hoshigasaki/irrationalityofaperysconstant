@@ -1,0 +1,9 @@
+(s,r) = (4,1), 1 <= n <= 24: 105 pairs (n,p) with n < p^2, p <= n+2; [cong] 6768 coefficients; [ctrl] sign-flipped target fails at 1252 of them; [sav] 88 pairs with p <= n; [pf],[C],[sym],[crude],[fin],[sharp],[form] checked
+(s,r) = (6,1), 1 <= n <= 14: 43 pairs (n,p) with n < p^2, p <= n+2; [cong] 2406 coefficients; [ctrl] sign-flipped target fails at 334 of them; [sav] 32 pairs with p <= n; [pf],[C],[sym],[crude],[fin],[sharp],[form] checked
+(s,r) = (6,2), 1 <= n <= 14: 43 pairs (n,p) with n < p^2, p <= n+2; [cong] 2406 coefficients; [ctrl] sign-flipped target fails at 208 of them; [sav] 32 pairs with p <= n; [pf],[C],[sym],[crude],[fin],[sharp],[form] checked
+(s,r) = (8,1), 1 <= n <= 10: 27 pairs (n,p) with n < p^2, p <= n+2; [cong] 1480 coefficients; [ctrl] sign-flipped target fails at 240 of them; [sav] 18 pairs with p <= n; [pf],[C],[sym],[crude],[fin],[sharp],[form] checked
+(s,r) = (8,2), 1 <= n <= 10: 27 pairs (n,p) with n < p^2, p <= n+2; [cong] 1480 coefficients; [ctrl] sign-flipped target fails at 88 of them; [sav] 18 pairs with p <= n; [pf],[C],[sym],[crude],[fin],[sharp],[form] checked
+(s,r) = (8,3), 1 <= n <= 10: 27 pairs (n,p) with n < p^2, p <= n+2; [cong] 1480 coefficients; [ctrl] sign-flipped target fails at 40 of them; [sav] 18 pairs with p <= n; [pf],[C],[sym],[crude],[fin],[sharp],[form] checked
+(s,r) = (10,4), 1 <= n <= 8: 21 pairs (n,p) with n < p^2, p <= n+2; [cong] 1220 coefficients; [ctrl] sign-flipped target fails at 36 of them; [sav] 14 pairs with p <= n; [pf],[C],[sym],[crude],[fin],[sharp],[form] checked
+[apery] (4,1): Q_3 = 2u_n, P = 2v_n for n <= 12
+FAILURES: 0

@@ -1,0 +1,8 @@
+n=1  sum rho_n^2 = 0.22463394   lower bound 1/(8N) = 0.0625
+n=2  sum rho_n^2 = 0.08015075   lower bound 1/(8N) = 0.020833
+n=3  sum rho_n^2 = 0.040800225   lower bound 1/(8N) = 0.010417
+n=4  sum rho_n^2 = 0.024659553   lower bound 1/(8N) = 0.00625
+n=5  sum rho_n^2 = 0.016496086   lower bound 1/(8N) = 0.0041667
+n=6  sum rho_n^2 = 0.011799876   lower bound 1/(8N) = 0.0029762
+n=7  sum rho_n^2 = 0.0088539422   lower bound 1/(8N) = 0.0022321
+n=8  sum rho_n^2 = 0.0068860203   lower bound 1/(8N) = 0.0017361

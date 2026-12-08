@@ -1,0 +1,15 @@
+ok    rules (a),(b),(a'),(b') for k = 0..8
+ok    ROW2 reduced, n,m symbolic:  lhs == 2(2n+1)[S(t)-S(t-1)]/(rho_n sigma_m)
+ok    S(t)-S(t-1) = [ ((N+1)t-N)/(t^2+t-N) - (m+1) ] rho_n sigma_m
+ok    (T) pointwise: rho_n sigma_n + rho_{n+1} sigma_n - 2 rho_n sigma_{n+1} = 0, n symbolic
+      (2 r11 - 1 - 5 r10)/(G(t)-G(t-1)) simplifies to: -4/(n + 1)
+ok    (FIVE) reduced, n symbolic: ratio equals -4/(n+1)
+ok    G(t)-G(t-1) = (n+1)[(n+1)^2+(n+1)t-t^2] rho_n s_n / beta^2
+ok    LOG2 reduced: (n+1)rho_{n+1} - 3(2n+1)rho_n + n rho_{n-1} = -2(2n+1)[rho_n(t+1)+rho_n(t)]
+ok    ROW2 explicit, n = 1..8, m = 0..8
+ok    LOG2 explicit, n = 1..8
+ok    (T) explicit, n = 0..8
+ok    (FIVE) explicit with constant -4/(n+1), n = 0..8
+ok    ROW2 at n = 0 (no n^2 term), m = 0..8
+ok    LOG2 at n = 0 (no n term)
+FAILED: none

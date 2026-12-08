@@ -1,0 +1,6 @@
+limit 3 + 2*sqrt(2) = 5.82842712474619
+n = 10: r1 = 5.0929, r2 = 5.8036, r2 + 1/r1 == 6 exactly
+n = 50: r1 = 5.6636, r2 = 5.8234, r2 + 1/r1 == 6 exactly
+n = 200: r1 = 5.7863, r2 = 5.8272, r2 + 1/r1 == 6 exactly
+n = 400: r1 = 5.8073, r2 = 5.8278, r2 + 1/r1 == 6 exactly
+range checked: n in {10, 50, 200, 400}; all assertions passed

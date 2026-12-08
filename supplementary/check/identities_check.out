@@ -1,0 +1,107 @@
+ok    section 3.1 (3.1): sum_{t>=1} 1/(t+k)^3 = zeta(3) - H_k^(3), k = 0..12 (Hurwitz zeta, 35 digits; k = 0..3 also by direct summation, 25 digits)
+ok    section 3.1: d_n^3 H_k^(3) is an integer for k <= n <= 20
+ok    section 3.3: a polynomial of degree <= n with zeros at 1..n is a constant times (1-t)...(n-t), n = 1..5
+ok    section 3.3: rho_0 = 1/t; rho_n vanishes at t = 1..n, n = 1..6
+ok    section 3.3 (3.2): rho_n = sum_k (-1)^k a_k(n)/(t+k), a_k(n) = C(n,k) C(n+k,k), n = 0..6
+ok    section 3.3, proof of (3.2): (k+1)...(k+n)/prod_{j != k}(j-k) = (-1)^k (n+k)!/(k!^2 (n-k)!) = (-1)^k a_k(n), and prod_{j != k}(j-k) = (-1)^k k! (n-k)!, k <= n <= 8
+ok    section 3.3, example: rho_1 = (1-t)/(t(t+1)) = 1/t - 2/(t+1), rho_2 = 1/t - 6/(t+1) + 6/(t+2)
+ok    section 3.4, rule (a): rho_{n+1}(t) = rho_n(t) (n+1-t)/(n+1+t), n = 0..6
+ok    section 3.4, rule (b): t^2 rho_n(t) = (t-n)(t+n+1) rho_n(t+1) = (t^2 + t - N) rho_n(t+1), n = 0..6
+ok    section 3.4, reason for (b): from t to t+1 the numerator is multiplied by -t/(n-t) and the denominator by (t+n+1)/t, n = 1..6
+ok    section 4, table, first candidate: (1/2) rho_n'' = sum_k (-1)^k a_k(n)/(t+k)^3 (n = 1..4); its sum over t >= 1 is 2 - zeta(3) = 0.80 for n = 1 and zeta(3) - 3/4 = 0.45 for n = 2
+ok    section 4, table, first candidate: the same two sums by direct summation of rho_n''/2 (20 digits)
+ok    section 4, table: a simple zero does not survive a derivative (rho_n'(j) != 0, rho_n''(1) != 0), a double zero survives one ((rho_n^2)'(j) = 0), j = 1..n, n = 1..5
+ok    section 4, table, second candidate: rho_1^3 = 1/t^3 - 6/t^2 + 18/t - 8/(t+1)^3 - 12/(t+1)^2 - 18/(t+1) (triple, double and simple poles); its sum over t >= 1 is -7 zeta(3) - 18 zeta(2) + 38 (exactly from the partial fractions, and by direct summation to 15 digits)
+ok    section 4: sum_k (-1)^k a_k(n) = (-1)^n, n = 0..40, and it is the limit of t rho_n(t) at infinity (n = 0..6)
+ok    section 4: -1/2 times the derivative of 1/(t+k)^2 is 1/(t+k)^3
+ok    section 5.1/5.2, Lemma 2 (i): Pol[rho_n^2] = sum_k a_k(n)^2 (double-pole coefficients read off the function, n = 0..5); u_0..u_4 = 1, 5, 73, 1445, 33001
+ok    section 5.2, Lemma 2 (i): a_k(n+1)/a_k(n) = (n+1+k)/(n+1-k), k <= n <= 12; u_n <= u_{n+1}, n = 0..40
+ok    section 5.2, proof of (ii): 1/((t+k)(t+l)) = [1/(t+k) - 1/(t+l)]/(l-k) (symbolic in k, l)
+ok    section 5.2, proof of (ii): rho_n^2 = sum_k [A_k/(t+k)^2 + B_k/(t+k)] with A_k = a_k^2, B_k = 2 sum_{l != k} (-1)^(k+l) a_k a_l/(l-k); -1/2 (rho_n^2)' = sum_k [A_k/(t+k)^3 + (1/2) B_k/(t+k)^2]; sum_k B_k = 0; t rho_n^2 -> 0 (n = 0..5)
+ok    section 5.2, proof of (ii): sum_{t>=1} 1/(t+k)^2 = zeta(2) - H_k^(2), k = 0..12 (Hurwitz zeta, 35 digits)
+ok    section 5.2, Lemma 2 (ii): v_0 = 0, v_1 = 6 = 4*1 + (-1)*2*1/(0-1), v_2 = 351/4, v_3 = 62531/36
+ok    section 5.2, Lemma 2 (ii): d_n^3 v_n is an integer, n = 0..14; d_n/(l-k) and d_n^2 H_k^(2) are integers, k, l <= n <= 14
+ok    section 5.2, Lemma 2 (ii) and section 11.4: reading rho_n rho_m at its poles gives Val = U(n,m) zeta(3) - V(n,m), with no zeta(2), and V as in the formula of Lemma 2 (exact, m <= n <= 3)
+ok    section 5.2, Lemma 2 (ii): z_n = u_n zeta(3) - v_n against the direct sum -1/2 sum_{t>=1} (rho_n^2)'(t), n = 0..4, and the same for rho_{n+1} rho_n, n = 0..2 (20 digits)
+ok    section 5.2, example n = 1: rho_1^2 = 1/t^2 + 4/(t+1)^2 - 4/t + 4/(t+1); -1/2 (rho_1^2)' = 1/t^3 + 4/(t+1)^3 - 2/t^2 + 2/(t+1)^2; at t = 1 this is 1 + 1/2 - 2 + 1/2 = 0; the sum is 5 zeta(3) - 6 = 0.0103
+      section 6.1, n = 3: the terms -rho_3 rho_3'(t) are positive from t = 13 on; real zeros of rho_3'/rho_3: -2.5444, -1.3984, -0.26076, 1.2692, 2.4485, 12.486
+      section 6.1, n = 3: sum over t >= 13 = 0.00045767, sum over 4 <= t <= 12 = -0.00045483, z_3 = 2.8434e-6, ratio = 161.0
+ok    section 6.1: for n = 3 the terms with 4 <= t <= 12 are negative and add up to -4.55e-4, those with t >= 13 are positive (rho_3'/rho_3 has no zero beyond 13 and is negative there) and add up to 4.58e-4; z_3 = 2.8e-6; each part is about 160 times z_3
+ok    section 6.1: for n = 3 the terms with t >= 24 alone add up to 3.2e-4, more than a hundred times z_3
+ok    section 6.1: the same number by direct summation of -rho_3 rho_3'(t) over t >= 13 (15 digits)
+ok    section 6.1: (rho_n^2)' vanishes at t = 1..n and rho_n(n) = 0 (n = 1..6); |z_n| <= 1 for n = 1..14
+ok    section 6.2: the Wronskian u_n z_{n-1} - u_{n-1} z_n = u_{n-1} v_n - u_n v_{n-1} is 6/n^3 exactly, n = 1..14
+ok    section 6.3: x^s e^(-x) - s x^(s-1) e^(-x) = -d/dx (x^s e^(-x))
+ok    section 6.3, Lemma 3: Pol[F(t) - F(t-1)] = 0 and Val[F(t) - F(t-1)] = F'(0)/2, read exactly at the poles, for F = 1/(t+1)^2 (F'(0) = -2), t^2/(t+1)^2, -t/(t+1), the F of Lemmas 4 and 5 (n = 1..3), S of (ROW) and K of (COL) (indices 0..2)
+ok    section 6.3, Lemma 3: the same by direct summation (20 digits): Val = 0 for F = t^2/(t+1)^2 and for the F of Lemma 4 at n = 1; Val = -1 for F = 1/(t+1)^2; Val = -1/2 for F = -t/(t+1)
+ok    section 6.3, proof of Lemma 3: the coefficient of 1/(t+k)^2 in F(t-1) is c_{k+1}(F) (F of Lemmas 4, 5, n = 1..3)
+ok    section 7.1: u_{n+1/2} = Pol[rho_{n+1} rho_n] = sum_k a_k(n+1) a_k(n) (read off the function, n = 0..4); u_{1/2}, u_{1 1/2}, u_{2 1/2}, u_{3 1/2} = 1, 13, 253, 5741
+ok    section 7.2: rho_{n+1} = rho_n (n+1-t)/(n+1+t), rho_{n-1} = rho_n (n+t)/(n-t), rho_n(t+1)^2 = rho_n(t)^2 t^4/((n-t)^2 (n+1+t)^2); t^2 rho_n^2 -> 1 (n = 1..6)
+ok    section 7.2: F(t-1) = (n+1-t)(n+t) rho_n(t)^2 for F = (n-t)(n+1+t) rho_n(t+1)^2, and F(t-1) = (n+1-t)^2 rho_n(t)^2 for F = (n-t)^2 rho_n(t+1)^2 (n = 0..6)
+ok    section 7.2: hypotheses of Lemma 3 for both F, n = 1..6: poles at -1..-n-1, at most double; a finite limit at infinity (-1 and 1); F(0) = 0 and F'(0) = 0
+ok    section 7.3: (n+1-t)(n+t) = N + t - t^2, (n-t)(n+1+t) = N - t - t^2, their product is (N - t^2)^2 - t^2, and t^4 - (n+1-t)(n+t)(n-t)(n+1+t) = (2N+1) t^2 - N^2 (symbolic in n)
+ok    section 7.3: dividing by rho_n^2: left side alpha (n+1-t)/(n+1+t) + beta + gamma (n+t)/(n-t), right side t^4/((n-t)(n+1+t)) - (n+1-t)(n+t); times (n-t)(n+1+t) it is t^4 - (n+1-t)(n+t)(n-t)(n+1+t) (n = 1..6)
+ok    section 7.3, the weights: at t = n: gamma 2n(2n+1) = n^4; at t = -n-1: alpha (2n+2)(2n+1) = (n+1)^4; coefficient of t^2: alpha - beta + gamma = 2N+1; alpha + gamma = (N+1)/2; gamma = n^3/(2(2n+1)), alpha = (n+1)^3/(2(2n+1)), beta = -(3N+1)/2 = -c_n/(2(2n+1)); with them the two sides are equal (symbolic in n); they are the only solution (n = 1..6)
+ok    section 7.3, Lemma 4 (SQ-id): (n+1)^3 rho_{n+1} rho_n - c_n rho_n^2 + n^3 rho_n rho_{n-1} = 2(2n+1) [F(t) - F(t-1)], F(t) = (n-t)(n+1+t) rho_n(t+1)^2, c_n = (2n+1)(3n^2+3n+1), n = 1..6
+ok    section 7.3, Lemma 4 (SQ) for y = u: (n+1)^3 u_{n+1/2} + n^3 u_{n-1/2} = c_n u_n, exactly, n = 1..13
+ok    section 7.3, Lemma 4 (SQ) for y = z: the same relation for the rational parts v (z = u zeta(3) - v), exactly, n = 1..13
+ok    section 7.3, check n = 1, y = u: 8*13 + 1*1 = 105 = 21*5 (c_1 = 21, u_{1/2} = 1, u_1 = 5, u_{1 1/2} = 13)
+ok    section 7.3, check n = 1, y = z: z_{1/2} = zeta(3) - 1, z_1 = 5 zeta(3) - 6, z_{1 1/2} = 13 zeta(3) - 125/8, and 8 z_{1 1/2} + z_{1/2} = 21 z_1 (8*125/8 + 1 = 126 = 21*6)
+ok    section 7.4: (n+1-t)(n+1+t) = (n+1)^2 - t^2 and t^4 - ((n+1)^2 - t^2)^2 = 2(n+1)^2 t^2 - (n+1)^4 (symbolic in n)
+ok    section 7.4: dividing by rho_n^2: left side alpha (n+1-t)^2/(n+1+t)^2 + beta (n+1-t)/(n+1+t) + gamma, right side t^4/(n+1+t)^2 - (n+1-t)^2; times (n+1+t)^2 it is t^4 - (n+1-t)^2 (n+1+t)^2 (n = 0..6)
+ok    section 7.4, the weights: at t = 0: (alpha + beta + gamma)(n+1)^2 = -(n+1)^4; coefficient of t: -2(n+1) alpha + 2(n+1) gamma = 0; coefficient of t^2: alpha - beta + gamma = 2(n+1)^2; the only solution is alpha = gamma = (n+1)^2/4, beta = -(3/2)(n+1)^2, and with it the two sides are equal (symbolic in n); beta/alpha = -6
+ok    section 7.4, Lemma 5 (MIX-id): rho_{n+1}^2 - 6 rho_{n+1} rho_n + rho_n^2 = (4/(n+1)^2) [F(t) - F(t-1)], F(t) = (n-t)^2 rho_n(t+1)^2, n = 0..6
+ok    section 7.4, Lemma 5 (MIX) for y = u: u_{n+1} + u_n = 6 u_{n+1/2}, exactly, n = 0..13
+ok    section 7.4, Lemma 5 (MIX) for y = z: the same relation for the rational parts v, exactly, n = 0..13
+ok    section 7.4, proof of Lemma 5 and example, n = 0: F = t^2/(t+1)^2, F' = 2t/(t+1)^3, F'(0) = 0; F has one double pole, at -1, and F(t-1) one, at 0; u_1 + u_0 - 6 u_{1/2} = 5 + 1 - 6 = 0; z_1 + z_0 = (5 zeta(3) - 6) + zeta(3) = 6 (zeta(3) - 1) = 6 z_{1/2}
+ok    section 8, Proposition 6: 6 c_n - n^3 - (n+1)^3 = 6(2n+1)(3n^2+3n+1) - n^3 - (n+1)^3 = 34n^3 + 51n^2 + 27n + 5 (symbolic in n)
+ok    section 8, Proposition 6 (A) for y = u: (n+1)^3 u_{n+1} - b_n u_n + n^3 u_{n-1} = 0, exactly, n = 1..40
+ok    section 8, Proposition 6 (A) for y = z: the same for the rational parts v, exactly, n = 1..13
+ok    section 8, Proposition 6 (A) for y = z, with z_0..z_4 from the direct sums: n = 1, 2, 3 (20 digits)
+ok    section 8, check n = 1: 8 y_2 = 117 y_1 - y_0; 8*73 = 584 = 117*5 - 1; 8 (73 zeta(3) - 351/4) and 117 (5 zeta(3) - 6) - zeta(3) are both 584 zeta(3) - 702
+ok    section 8, certificate: s(t) = 4(n+1)(n+1-t)^2 + 12(2n+1)(n+1-t)(n+t) + 4n(n+t)^2 = 4(2n+1)(-2t^2 + t + (2n+1)^2) (symbolic in n)
+ok    section 8, certificate: the weights (n+1)^3, n^3, 6 on Lemma 5 at n, Lemma 5 at n-1, Lemma 4 give the left side of (A) and the factors 4(n+1), 4n, 12(2n+1) (symbolic in n)
+ok    section 8, certificate: the three terms of s are the three functions F(t-1) (4n (n-t)^2 rho_{n-1}^2 = 4n (n+t)^2 rho_n^2), and (n+1)^3 rho_{n+1}^2 - b_n rho_n^2 + n^3 rho_{n-1}^2 = H(t) - H(t-1) with H(t-1) = s(t) rho_n(t)^2, n = 1..4
+ok    section 8, certificate read at the poles: B(n,k) = -s(-k) a_k(n)^2; the double-pole coefficient of H(t) - H(t-1) at t = -k is B(n,k) - B(n,k-1) (n = 1..4), and B(n,k) - B(n,k-1) is the k-th term of (A) for u (n = 1..12, k = 0..n+2)
+ok    section 9, Lemma 7: rho_n'/rho_n = sum_{j=1..n} 1/(t-j) - sum_{j=0..n} 1/(t+j) (n = 1..5); for integers n < t <= n+60: |rho_n(t)| <= 1/t, the first sum is between 0 and 1 + 1/2 + ... + 1/n <= n, the second between 0 and (n+1)/t <= 1 (n = 1..8)
+ok    section 9, Lemma 7: 1/t^2 < 1/(t-1) - 1/t for t = 2..2000; |z_n| <= 1 for n = 1..14
+ok    section 9, Proposition 8: w_1 = u_1 z_0 - u_0 z_1 = u_0 v_1 - u_1 v_0 = 6, and k^3 w_k = 6 with w_k = u_{k-1} v_k - u_k v_{k-1}, exactly, k = 1..14
+ok    section 9, Proposition 8: z_n/u_n = sum_{k>n} 6/(k^3 u_k u_{k-1}), n = 0..10 (the series summed to k = 40; 50 digits)
+ok    section 9, Proposition 8: 0 < z_n < 3/(n^2 u_n), n = 1..14; u_K >= a_1(K)^2 = K^2 (K+1)^2, K = 1..40
+ok    section 9, Proposition 8: 1/k^3 < 1/((k-1)k(k+1)) = (1/2)[1/((k-1)k) - 1/(k(k+1))], k = 2..300; summed over n < k <= 300 this is 1/(2n(n+1)) - 1/(2*300*301) < 1/(2n^2), n = 1..20
+ok    section 9: the partial sums of 6 sum 1/(k^3 u_k u_{k-1}) are v_n/u_n (exactly, n = 1..14): 6/5 = 1.2, 351/292 = 1.2020548, 62531/52020 = 1.20205690119; zeta(3) = 1.20205690316
+ok    section 9, Lemma 9: b_n - n^3 = 33n^3 + 51n^2 + 27n + 5; minus 30(n+1)^3 it is 3n^3 - 39n^2 - 63n - 25, which is 380 at n = 15; its derivative 9n^2 - 78n - 63 is positive for n >= 15 (larger root below 15)
+ok    section 9, Lemma 9: u_{n+1} >= 30 u_n for n = 15..40; u_15 >= 1; it already holds from n = 12 and fails at n = 11
+ok    section 9: the ratios u_{n+1}/u_n are 5, 14.6, 19.8 at n = 0, 1, 2 and 30.9 at n = 15; (1+sqrt 2)^4 = 33.97 is the larger root of x + 1/x = 34
+ok    section 10: d_n = lcm(1..n) < 3^n for n = 1..500 (the imported fact, on a range); e^3 = 20.09 < 21 < 27 < 30; 4^3 = 64
+ok    section 10, the theorem: q_n = d_n^3 u_n and p_n = d_n^3 v_n are integers (n <= 14); 3 d_n^3/(n^2 u_n) <= 3*27^n/30^(n-15) = 3*30^15*(27/30)^n for n = 15..41
+ok    section 10: the bound 3*30^15*(27/30)^n falls below 1 only at n = 495
+ok    section 10: d_n^3 = 1, 8, 216, 1728 and d_n^3 z_n = 0.0103, 0.0012, 0.00061, 0.00010 for n = 1, 2, 3, 4
+ok    section 11.1: 34n^3 + 51n^2 + 27n + 5 = 6 c_n - (n^3 + (n+1)^3) = (2n+1)(17n^2 + 17n + 5); the leading coefficient of c_n is 6 and 34 = 6*6 - 2 = 6^2 - 2; u_0 v_1 - u_1 v_0 = v_1 = 6
+      section 11.2, staircase z recomputed: 1.2021, 0.20206, 0.010285, 0.0017397, 0.00015393, 2.6129e-5, 2.8434e-6, 4.8368e-7, 5.866e-8
+ok    section 11.2, table, row u (index 0, 1/2, ..., 4): 1, 1, 5, 13, 73, 253, 1445, 5741, 33001
+ok    section 11.2, table, row z: 1.202, 0.2021, 0.01028, 0.00174, 1.54e-4, 2.61e-5, 2.84e-6, 4.84e-7, 5.87e-8 (each entry rounded to the digits printed)
+ok    section 11.2: 5 + 1 = 6*1, 73 + 5 = 6*13, 8*13 + 1*1 = 21*5, 27*253 + 8*13 = 95*73 (c_1 = 21, c_2 = 95)
+      section 11.2, z_n/z_{n+1}, n = 0..13: 116.9, 66.81, 54.14, 48.47, 45.28, 43.24, 41.81, 40.77, 39.97, 39.34, 38.83, 38.41, 38.05, 37.75
+ok    section 11.2: the ratios z_n/z_{n+1} are 117, 67, 54, 48, 45 (n = 0..4), still decrease at n = 12, where the ratio is 38.1
+ok    section 11.3, What 6 means: at t = -k, rho_{n+1}/rho_n = (n+1+k)/(n+1-k) (n = 1..5); r^2 + 1 - 6r = 0 at r = 3 + 2 sqrt 2 = (1+sqrt 2)^2, which is the value at k = (n+1)/sqrt 2; 6 = lambda + 1/lambda
+ok    section 11.3, The 6 in the series: rho_1 rho_0 = 1/t^2 - 2/t + 2/(t+1), so z_{1/2} = zeta(3) - 1; (5 zeta(3) - v_1) + zeta(3) = 6 zeta(3) - 6 gives v_1 = 6
+ok    section 11.3: half-step Wronskian u_n z_{n+1/2} - z_n u_{n+1/2} = v_n u_{n+1/2} - u_n v_{n+1/2} = -1/(n+1)^3, exactly, n = 0..13
+ok    section 11.3, Why Lemma 3 carries (1/2) F'(0): for n = 0, rho_1 rho_0 - rho_0^2 = 2 [F(t) - F(t-1)] with F = (0-t)(1+t) rho_0(t+1)^2 = -t/(t+1), F'(0) = -1; u_{1/2} - u_0 = 0; z_{1/2} - z_0 = -1 = 2 * (1/2) F'(0)
+ok    section 11.3, How far the choice of F is forced: for F = p(t) rho_n(t+1)^2, F(t) - F(t-1) = rho_n^2/(n+1+t)^2 times p(t) t^4/(t-n)^2 - p(t-1)(n+1+t)^2; t-n does not divide t^4; with p = (t-n)^2 q the bracket is t^4 [q(t) - q(t-1)] + (n+1)^2 [2t^2 - (n+1)^2] q(t-1), of degree d+3 with leading coefficient d*l for q of degree d = 1, 2, 3 (n = 1..4)
+ok    section 11.3, the count: the five staircase terms are rho_n^2 times (n+t)^2/(n-t)^2, (n+t)/(n-t), 1, (n+1-t)/(n+1+t), (n+1-t)^2/(n+1+t)^2; t^4/((n-t)^2 (n+1+t)^2) = 1 - 2/t + O(1/t^2); every p of degree <= 2 gives exactly one five-term relation with H(t-1) = p(t) rho_n(t)^2; the p whose two mixed coefficients vanish is s of section 8 up to a factor, and the relation is (A) (n = 1..5)
+ok    section 11.4: U(n,m) = Pol[rho_n rho_m] = sum_k a_k(n) a_k(m) (read off the function, n, m <= 3); U, V symmetric; u_n = U(n,n), u_{n+1/2} = U(n+1,n); U(1,0) = 1, U(2,1) = 13
+ok    section 11.4 (ROW): (n+1)^3 (rho_{n+1} rho_m - rho_n rho_m) - n^3 (rho_n rho_m - rho_{n-1} rho_m) - 2M(2n+1) rho_n rho_m = -2(2n+1) [S(t) - S(t-1)], S(t) = t^2 rho_m(t) rho_n(t+1), n = 1..5, m = 0..3
+ok    section 11.4, proof of (ROW): rho_{n+1} - rho_n = -2t rho_n/(n+1+t), rho_n - rho_{n-1} = -2t rho_n/(n-t); the form -2(2n+1) W(t) rho_n with W = t[(N+1)t - N]/(t^2+t-N); the bracket (2n+1)[N - (N+1)t] and the denominator -(t^2+t-N) (symbolic in n); S(t-1) = (t^2-t-M) rho_m rho_n; S(t) = t^4 rho_m rho_n/(t^2+t-N); t^4 - (t^2-t)(t^2+t-N) = t[(N+1)t - N]; S(t) - S(t-1) = (W + M) rho_n rho_m; t rho_m(t) = 1 at t = 0; S'(0) = rho_n(1) = 0; finite limit (n = 1..5, m = 0..3)
+ok    section 11.4 (R) for f = U: (n+1)^3 U(n+1,m) + n^3 U(n-1,m) = [n^3 + (n+1)^3 + 2m(m+1)(2n+1)] U(n,m), exactly, n = 1..10, m = 0..10
+ok    section 11.4 (R) for f = Z: the same relation for the rational parts V, exactly, n = 1..8, m = 0..8
+ok    section 11.4, at m = n: S(t) = t^2 rho_n(t) rho_n(t+1) = -(n-t)(n+1+t) rho_n(t+1)^2 = -F of Lemma 4 (n = 1..6), and n^3 + (n+1)^3 + 2N(2n+1) = c_n (symbolic in n)
+ok    section 11.4, the weights are forced: c'(rho_{n+1} - rho_n) - c(rho_n - rho_{n-1}) = 2t rho_n L(t)/(t^2+t-N), L = (n c' - (n+1)c) - (c' + c)t; the condition 2t L + kappa (t^2+t-N) = gamma (t[(N+1)t - N] + M(t^2+t-N)) gives kappa = gamma M (at t = 0) and n^3 c' = (n+1)^3 c; n(N+1) - N = n^3, (n+1)(N+1) + N = (n+1)^3 (n = 1..6, m = 0..3)
+ok    section 11.4, row 0: U(n,0) = 1 and V(n,0) = H_n^(3), so Z(n,0) = zeta(3) - H_n^(3) (exactly, n = 0..14); Z(1,0) = z_{1/2} = zeta(3) - 1; at m = 0 (R) reads (n+1)^3 (y_{n+1} - y_n) = n^3 (y_n - y_{n-1}), and y_{n+1} - y_n = -1/(n+1)^3
+ok    section 11.4, the case n = 0: rho_1 - rho_0 = -2t rho_0/(1+t); rho_1 rho_m - (1+2M) rho_0 rho_m = -2 [S(t) - S(t-1)], S(t) = t^2 rho_m(t) rho_0(t+1); S'(0) = rho_0(1) = 1 and Val[S(t) - S(t-1)] = 1/2 (m = 0..3)
+ok    section 11.4, the case n = 0: U(1,m) = (1+2M) U(0,m) and Z(1,m) - (1+2M) Z(0,m) = -1, that is V(1,m) = (1+2M) V(0,m) + 1, exactly, m = 0..12
+ok    section 11.4 (COL): b^3 rho_n rho_{l+1} - a^3 rho_{n+1} rho_l - r rho_n rho_l = 2(a-b) [K(t) - K(t-1)], a = n+1, b = l+1, r = (b-a)(a^2 - ab + b^2), K(t) = (t-n)(t-l) rho_n(t+1) rho_l(t+1), n, l = 0..4
+ok    section 11.4, proof of (COL): the left side is 2(a-b) rho_n rho_l [(a^2+b^2)t^2 - a^2 b^2]/((t+a)(t+b)); (t-n) rho_n(t+1) = t^2 rho_n(t)/(t+a); K(t) = t^4 rho_n rho_l/((t+a)(t+b)); K(t-1) = (t-a)(t-b) rho_n rho_l; t^4 - (t^2-a^2)(t^2-b^2) = (a^2+b^2)t^2 - a^2 b^2; K'(0) = 0; finite limit; at l = n, r = 0 and K is the F of Lemma 5 (n, l = 0..4)
+ok    section 11.4 (COL) for f = U and f = Z: (l+1)^3 f(n,l+1) = (n+1)^3 f(n+1,l) + r f(n,l), exactly for U and for the rational parts V, n, l = 0..6
+
+all checks passed

@@ -1,0 +1,14 @@
+1. C(x,k)C(x+k,k) = prod_(i=1..k) (x^2+x-i(i-1))/i^2 for 0 <= k <= 8: OK
+2. R_(k,j) polynomial, = prod_(i=j+1..k), degree 2(k-j), for 1 <= j <= k <= 8: OK
+3. degree of Q_n:
+   n = 0: Q_0 = 0  -> OK (Q_0 = 0)
+   n = 1: degree 0 (2n-2 = 0), leading coefficient 1  -> OK
+   n = 2: degree 2 (2n-2 = 2), leading coefficient 3/4  -> OK
+   n = 3: degree 4 (2n-2 = 4), leading coefficient 5/18  -> OK
+   n = 4: degree 6 (2n-2 = 6), leading coefficient 35/576  -> OK
+   n = 5: degree 8 (2n-2 = 8), leading coefficient 7/800  -> OK
+   n = 6: degree 10 (2n-2 = 10), leading coefficient 77/86400  -> OK
+   n = 7: degree 12 (2n-2 = 12), leading coefficient 143/2116800  -> OK
+   n = 8: degree 14 (2n-2 = 14), leading coefficient 143/36126720  -> OK
+Range: identity and R_(k,j) for k <= 8; degree of Q_n for 0 <= n <= 8.
+ALL OK

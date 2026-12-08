@@ -1,0 +1,36 @@
+f(n,m) = Pol[rho_n sigma_m], 0 <= n,m <= 6 (rows n):
+    [1, 1, 1, 1, 1, 1, 1]
+    [1, 3, 5, 7, 9, 11, 13]
+    [1, 7, 19, 37, 61, 91, 127]
+    [1, 13, 55, 147, 309, 561, 923]
+    [1, 21, 131, 471, 1251, 2751, 5321]
+    [1, 31, 271, 1281, 4251, 11253, 25493]
+    [1, 43, 505, 3067, 12559, 39733, 104959]
+diagonal b_n: [1, 3, 19, 147, 1251, 11253, 104959, 1004307]
+ok    b_0..b_4 = 1, 3, 19, 147, 1251
+      max |direct - formula| = 1.72e-36
+ok    V(n,m) = f(n,m) zeta(2) - r(n,m) agrees with direct summation to 1e-25, n,m <= 6
+ok    d_max(n,m)^2 r(n,m) is an integer, n,m <= 8
+ok    ROW2 for f: (n+1)^2 f(n+1,m) = (2n+1)(2m+1) f(n,m) + n^2 f(n-1,m), n = 1..8, m = 0..8
+ok    ROW2 for r (hence for V), same range
+ok    n = 0: f(1,m) = (2m+1) f(0,m), but V(1,m) - (2m+1) V(0,m) = -2 (boundary -S(0) = -1, times 2)
+ok    (T): f(n,n) + f(n+1,n) = 2 f(n,n+1), and the same for r, n = 0..11
+ok    (FIVE): 2 F(n+1,n+1) - F(n,n) = 5 F(n+1,n) for F = f and F = r, n = 0..11
+ok    b_n satisfies (n+1)^2 y_{n+1} = (11n^2+11n+3) y_n + n^2 y_{n-1}, n = 1..29
+diagonal r_n (so z_n = b_n zeta(2) - r_n): ['0', '5', '125/4', '8705/36', '32925/16']
+ok    r_n satisfies the same recurrence, n = 1..11
+ok    r_n equals Apery's a_n (formula quoted from memory, see notes), n = 0..12
+ok    r_1 = 5, r_2 = 125/4
+z_n = b_n zeta(2) - r_n, n = 0..8: ['1.64493', '-0.0651978', '0.00374727', '-0.000247729', '1.76271e-5', '-1.31246e-6', '1.00776e-7', '-7.91213e-9', '6.31744e-10']
+ratios z_n/z_{n+1}: ['-17.399', '-15.126', '-14.054', '-13.431', '-13.024', '-12.737', '-12.524', '-12.36', '-12.23', '-12.124', '-12.036']
+golden ratio^5 = 11.09017
+ok    z_1 = 3 zeta(2) - 5 = -0.0651...
+log 2: l_n = [1, 3, 13, 63, 321, 1683]  s_n = ['0', '2', '9', '131/3', '445/2']
+ok    l_0..l_3 = 1, 3, 13, 63
+      max |direct - formula| = 2.47e-38
+ok    Lam_n = sum (-1)^(t-1) rho_n(t) = l_n log2 - s_n agrees with direct summation to 1e-25, n <= 6
+ok    l_n satisfies (n+1)y_{n+1} = 3(2n+1)y_n - n y_{n-1}, n = 1..29
+ok    s_n satisfies it too, n = 1..11
+ok    n = 0: Lam_1 - 3 Lam_0 = -2 (boundary F(0) = rho_0(1) = 1, times -2)
+Lam_n, n = 0..6: ['0.693147', '0.0794415', '0.0109133', '0.00160571', '0.00024496', '3.82157e-5', '6.05335e-6']
+FAILED: none

@@ -1,0 +1,29 @@
+ok    sections 5.2, 11.4: Z(n,m) = U(n,m) zeta(3) - V(n,m) agrees with the direct sum, n, m <= 2 (20 digits)
+      staircase of section 11.2, recomputed:
+        Z(0,0) = 1.20206   text: 1.202
+        Z(0,1) = 0.202057   text: 0.2021
+        Z(1,1) = 0.0102845   text: 0.01028
+        Z(1,2) = 0.00173974   text: 0.00174
+        Z(2,2) = 0.000153931   text: 0.000154
+        Z(2,3) = 2.6129e-5   text: 2.61e-5
+        Z(3,3) = 2.84339e-6   text: 2.84e-6
+        Z(3,4) = 4.83675e-7   text: 4.84e-7
+        Z(4,4) = 5.86599e-8   text: 5.87e-8
+ok    section 11.2: the 9 entries of the row z of the staircase table (index 0, 1/2, ..., 4), to the digits printed
+ok    section 11.4, row 0: Z(0,m) = zeta(3) - H_m^(3), m <= 4 (Z is symmetric by construction)
+      z_n/z_{n+1}, n = 0..12: ['116.9', '66.81', '54.14', '48.47', '45.28', '43.24', '41.81', '40.77', '39.97', '39.34', '38.83', '38.41', '38.05']
+ok    section 11.2: z_n/z_{n+1} = 117, 67, 54, 48, 45 for n = 0..4 (rounded) and 38.1 at n = 12
+ok    section 11.2: the ratios decrease for n = 0..12 and stay above (1+sqrt 2)^4
+      a_k(800) is largest at k = 566, k/n = 0.7075; 1/sqrt 2 = 0.7071
+ok    section 11.3, What 6 means: a_k(n) peaks at k/n = 0.7075 for n = 800 (1/sqrt 2 = 0.7071)
+ok    section 11.3, What 6 means: lambda = (1+sqrt 2)^2 = 3 + 2 sqrt 2 satisfies lambda + 1/lambda = 6
+ok    sections 9, 10, 11.1: lambda^2 = (1+sqrt 2)^4 = 33.97 and lambda^2 + lambda^-2 = 34 = 6*6 - 2
+      Beukers double integral with L_1 L_1 = 0.0205690315959;  2 z_1 = 0.0205690315959
+ok    section 3.4 (remark): z_1 is half of the double integral with L_1(x) L_1(y) (25 digits, by the series for the integral)
+ok    section 3.4 (remark): rho_1(t) = int_0^1 x^(t-1) (1 - 2x) dx = 1/t - 2/(t+1) at t = 1/2, 2, 7
+ok    sections 8, 12: with B(n,k) = 4(2n+1)(k(2k+1) - (2n+1)^2) C(n,k)^2 C(n+k,k)^2, B(n,k) - B(n,k-1) is the k-th term of (A), n = 1..8, k = 0..n+2
+ok    sections 8, 12: B(n,k) = -s(-k) a_k(n)^2 with s(t) = 4(2n+1)(-2t^2 + t + (2n+1)^2), n = 0..8, k = 0..n
+ok    section 10: e^3 = 20.09 < 21, (1+sqrt 2)^4 = 33.97, 27 < 30, 4^3 = 64 > 30
+ok    section 10: the final bound 3 * 30^15 * (27/30)^n is decreasing and drops below 1 at n = 495
+
+all checks passed

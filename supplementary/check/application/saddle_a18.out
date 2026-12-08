@@ -1,0 +1,76 @@
+===== a = 20 =====
+zeros of w' found in 0 < Re z < 1: ['(0.992234120295 - 0.0120053982933j)']
+z0      = (0.9922341202947 - 0.01200539829331j)
+w(z0)   = (-22.02001639201 + 3.104408624136j)
+w''(z0) = 216.7641545152 * exp(i * -0.9471277167831 )
+cos(alpha0 + 2 theta), theta = +-pi/2: -0.58401705
+Im w(z0) / pi = 0.9881639558167
+f(-200), f(200) = 6.353182 -12.636367  (limits 2 pi and -4 pi)
+sign changes of f on Re z = x0 (|y| <= 2: step 1/2000; 2 < |y| <= 200: step 1/10): ['-0.012']  y0 = -0.012005398
+max of Re w on the grid of the line: -22.0200163939  Re w(z0) = -22.020016392
+Re w(z0) + 22 (trivial denominators d_n^22) = -0.020016392
+Re w(z0) + 21 (one power saved)              = -1.0200164
+direct series:  n, S_n(1), log|S_n(1)|/n, and the prediction
+   Re w(z0) - (a/2 + 3/2) log(n)/n   [our count of the powers of n in Stirling's formula;
+   the arXiv version of Rivoal's Lemme 5 prints n^(11/2) for a = 20; a power of n does not
+   change the limit of the n-th root]
+     10      1.7760298e-107   -24.5802225   -24.6679892
+     20      2.1910394e-207   -23.7925369   -23.7425624
+     40     -8.1254054e-401   -23.0310407   -23.0805692
+     60     -6.5514351e-594   -22.7642644   -22.8047658
+     80     -1.0076343e-786   -22.6228035   -22.6499327
+    100     -4.2925794e-980    -22.550765    -22.549611
+    120     2.5181032e-1171    -22.461697   -22.4788177
+    140     3.7214073e-1363   -22.4079241    -22.425937
+    160     3.6578693e-1555   -22.3701434   -22.3847945
+===== a = 18 =====
+zeros of w' found in 0 < Re z < 1: ['(0.987459132355 - 0.0184987904805j)']
+z0      = (0.9874591323546 - 0.01849879048046j)
+w(z0)   = (-19.26117094869 + 3.083416347541j)
+w''(z0) = 140.8899623409 * exp(i * -0.9050350595139 )
+cos(alpha0 + 2 theta), theta = +-pi/2: -0.61765801
+Im w(z0) / pi = 0.981481906643
+f(-200), f(200) = 6.3431826 -12.626368  (limits 2 pi and -4 pi)
+sign changes of f on Re z = x0 (|y| <= 2: step 1/2000; 2 < |y| <= 200: step 1/10): ['-0.018']  y0 = -0.01849879
+max of Re w on the grid of the line: -19.2611709488  Re w(z0) = -19.2611709487
+Re w(z0) + 20 (trivial denominators d_n^20) = 0.73882905
+Re w(z0) + 19 (one power saved)              = -0.26117095
+direct series:  n, S_n(1), log|S_n(1)|/n, and the prediction
+   Re w(z0) - (a/2 + 3/2) log(n)/n   [our count of the powers of n in Stirling's formula;
+   the arXiv version of Rivoal's Lemme 5 prints n^(11/2) for a = 20; a power of n does not
+   change the limit of the n-th root]
+     10       8.7329412e-95   -21.6578482   -21.6788853
+     20     -3.1011062e-181   -20.7818071   -20.8339304
+     40     -3.3844423e-351   -20.1747045   -20.2295018
+     60     -8.3040891e-521   -19.9588348   -19.9776812
+     80      4.9017395e-689   -19.8111442   -19.8363119
+    100      2.8853881e-857   -19.7225577   -19.7447138
+    120    -1.1868239e-1026   -19.6856752   -19.6800765
+    140    -2.2564957e-1193   -19.6155014   -19.6317941
+    160    -2.0515525e-1361   -19.5818732   -19.5942292
+===== a = 16 =====
+zeros of w' found in 0 < Re z < 1: ['(0.979707610328 - 0.0281339155622j)']
+z0      = (0.9797076103284 - 0.02813391556218j)
+w(z0)   = (-16.51076735909 + 3.051139522908j)
+w''(z0) = 92.88388578987 * exp(i * -0.8488678708539 )
+cos(alpha0 + 2 theta), theta = +-pi/2: -0.66083327
+Im w(z0) / pi = 0.9712078742676
+f(-200), f(200) = 6.3331832 -12.616369  (limits 2 pi and -4 pi)
+sign changes of f on Re z = x0 (|y| <= 2: step 1/2000; 2 < |y| <= 200: step 1/10): ['-0.028']  y0 = -0.028133916
+max of Re w on the grid of the line: -16.5107679104  Re w(z0) = -16.5107673591
+Re w(z0) + 18 (trivial denominators d_n^18) = 1.4892326
+Re w(z0) + 17 (one power saved)              = 0.48923264
+direct series:  n, S_n(1), log|S_n(1)|/n, and the prediction
+   Re w(z0) - (a/2 + 3/2) log(n)/n   [our count of the powers of n in Stirling's formula;
+   the arXiv version of Rivoal's Lemme 5 prints n^(11/2) for a = 20; a power of n does not
+   change the limit of the n-th root]
+     10      -2.6262588e-82   -18.7846417   -18.6982232
+     20      -9.548979e-156    -17.847342   -17.9337402
+     40       -1.56324e-302   -17.3733484   -17.3868762
+     60      6.0960075e-447   -17.1241317   -17.1590386
+     80     -4.3328748e-592   -17.0208018    -17.031133
+    100      -6.521576e-736   -16.9282751   -16.9482585
+    120      3.6104861e-880   -16.8749253   -16.8897771
+    140     2.5408005e-1024   -16.8351047   -16.8460931
+    160    -4.9242329e-1168   -16.7989076   -16.8121058
+exit status 0

@@ -1,0 +1,7 @@
+Installed 2 packages in 256ms
+[1] a = (2x+1)(2y-1), f*fbar = x^4+4y^4, M_Y(0,k) = [[2k^2,1],[0,2k^2]], (f,fbar) = dual of Ex.25 pair; conservativeness symbolic and for 0<=x,y<=6: ok
+[2] Q(n,m+1) = (n!)^2(m!)^2 2^m U2(n,m) and P(n,m+1) = (n!)^2(m!)^2 2^m V2(n,m)/2: exact, 169 pairs, 0<=n,m<=12: ok
+[3] g_(n+1) = (2n+1)(2m+1)g_n + n^4 g_(n-1) (1<=n<=12); A = (m!)^2 2^m [[1,H_m^(2)/2],[0,1]]; g_0, g_1; U2(0,m)=1, U2(1,m)=2m+1, V2(0,m)=H_m^(2), V2(1,m)=(2m+1)V2(0,m)+2; row relation for U2 and V2 (1<=n<=12): all for 0<=m<=12: ok
+[4] row identity of 11.6 symbolic in n,m,t (via shift ratios) and as rational functions for 0<=n,m<=6, including n = 0; S_2(0) = 1 if n = 0 else 0; S_2 -> 0; sigma_{m-1}(t)-sigma_{m-1}(t+1) = sigma_m(t), sigma_{m-1}(1) = 1/m, sigma_{m-1}/t - sigma_m/t = sigma_m/m (1<=m<=8): ok
+[5] sum_{t>=1} rho_n(t)sigma_m(t) = U2 zeta(2) - V2 to 20 digits, 0<=n,m<=5: ok
+ALL CHECKS PASSED (range 0<=n,m<=12)

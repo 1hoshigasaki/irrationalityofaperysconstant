@@ -1,0 +1,44 @@
+=== (1) Beukers-type integral ===
+n=0: (1/n!) d^n[x^n(1-x)^n] == sum (-1)^k C(n,k)C(n+k,k) x^k : True
+n=1: (1/n!) d^n[x^n(1-x)^n] == sum (-1)^k C(n,k)C(n+k,k) x^k : True
+n=2: (1/n!) d^n[x^n(1-x)^n] == sum (-1)^k C(n,k)C(n+k,k) x^k : True
+n=3: (1/n!) d^n[x^n(1-x)^n] == sum (-1)^k C(n,k)C(n+k,k) x^k : True
+n=4: (1/n!) d^n[x^n(1-x)^n] == sum (-1)^k C(n,k)C(n+k,k) x^k : True
+n=5: (1/n!) d^n[x^n(1-x)^n] == sum (-1)^k C(n,k)C(n+k,k) x^k : True
+n=0: I_n = 2.404113806319188570799476   2 z_n = 2.404113806319188570799476   |I_n - 2z_n| < 1e-25: True
+n=1: I_n = 0.02056903159594285399738162   2 z_n = 0.02056903159594285399738162   |I_n - 2z_n| < 1e-25: True
+n=2: I_n = 0.0003078613007656683617715807   2 z_n = 0.0003078613007656683617715807   |I_n - 2z_n| < 1e-25: True
+n=3: I_n = 0.000005686783040360798842323646   2 z_n = 0.000005686783040360798842323646   |I_n - 2z_n| < 1e-25: True
+n=4: I_n = 0.0000001173198027312959138565001   2 z_n = 0.0000001173198027312959138565001   |I_n - 2z_n| < 1e-25: True
+n=1 by 2D quadrature (20 digits): 0.0205690315959429  10*zeta(3)-12 = 0.0205690315959429
+
+=== (3) van der Poorten c_{n,k} vs the table ===
+(a) v_n == sum_k a_k(n)^2 c_{n,k}: [True, True, True, True, True]
+(b) c_{n,k} == V(n,k)/U(n,k), table over n=0..4 (rows), k=0..n (cols):
+   n=0 [True]
+   n=1 [True, False]
+   n=2 [True, False, False]
+   n=3 [True, False, False, False]
+   n=4 [True, False, False, False, False]
+(c) V(n,m) == sum_k a_k(n)a_k(m) c_{n,k}, m<=n:
+   n=0 [True]
+   n=1 [True, True]
+   n=2 [True, True, True]
+   n=3 [True, True, True, True]
+   n=4 [True, True, True, True, True]
+(d) c_{n,0} == V(n,0) (= sum_{j<=n} 1/j^3): [True, True, True, True, True]
+values: c_{n,k} (decimal), V(n,k)/U(n,k), zeta(3)-Z(n,0):
+   n=1 k=0: c=1.0  V/U=1.0  zeta3-c=0.202057  Z(n,k)/U(n,k)=0.202057
+   n=1 k=1: c=1.25  V/U=1.2  zeta3-c=-0.0479431  Z(n,k)/U(n,k)=0.0020569
+   n=2 k=0: c=1.125  V/U=1.125  zeta3-c=0.0770569  Z(n,k)/U(n,k)=0.0770569
+   n=2 k=1: c=1.20833333333  V/U=1.20192307692  zeta3-c=-0.00627643  Z(n,k)/U(n,k)=0.000133826
+   n=2 k=2: c=1.19791666667  V/U=1.20205479452  zeta3-c=0.00414024  Z(n,k)/U(n,k)=2.10864e-6
+   n=3 k=0: c=1.16203703704  V/U=1.16203703704  zeta3-c=0.0400199  Z(n,k)/U(n,k)=0.0400199
+   n=3 k=1: c=1.2037037037  V/U=1.20203703704  zeta3-c=-0.0016468  Z(n,k)/U(n,k)=1.98661e-5
+   n=3 k=2: c=1.20162037037  V/U=1.20205679988  zeta3-c=0.000436533  Z(n,k)/U(n,k)=1.03277e-7
+   n=3 k=3: c=1.2025462963  V/U=1.20205690119  zeta3-c=-0.000489393  Z(n,k)/U(n,k)=1.96774e-9
+   n=4 k=0: c=1.17766203704  V/U=1.17766203704  zeta3-c=0.0243949  Z(n,k)/U(n,k)=0.0243949
+   n=4 k=1: c=1.20266203704  V/U=1.20205228094  zeta3-c=-0.000605134  Z(n,k)/U(n,k)=4.62222e-6
+   n=4 k=2: c=1.20196759259  V/U=1.20205689332  zeta3-c=8.93106e-5  Z(n,k)/U(n,k)=9.84419e-9
+   n=4 k=3: c=1.20209986772  V/U=1.20205690308  zeta3-c=-4.29646e-5  Z(n,k)/U(n,k)=8.42493e-11
+   n=4 k=4: c=1.20198826058  V/U=1.20205690316  zeta3-c=6.86426e-5  Z(n,k)/U(n,k)=1.77752e-12

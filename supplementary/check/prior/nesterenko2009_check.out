@@ -1,0 +1,12 @@
+ranges: identity 1 <= u, v <= 6 (symbolic in s); (SIX) n <= 5; r_n n <= 9; (13) n <= 7
+N identity (9)/(11)                           True
+R_{u,v} = (-1)^{u+v} rho_u rho_v              True
+Q(t+1) = +-G_COL(t)                           True
+Q(t+1) = G of (SIX) at u=v=n+1                True
+r_n = 2 Z(floor(n/2), floor((n-1)/2))         True
+r_1 = 2zeta3, r_2 = 2zeta3 - 2                True
+(13)                                          True
+ALL PASS
+added: (u,v) = (n,n+1) versus (ROW) at m = n, n = 1..5
+ROW at m=n is -(his identity at (n,n+1))      True
+S(t) of ROW at m=n = Q(t+1) at (n,n+1)        True
